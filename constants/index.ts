@@ -86,15 +86,15 @@ export const footerLinks = [
       { title: "Events", url: "/" },
       { title: "Blog", url: "/" },
       { title: "Podcast", url: "/" },
-      { title: "Invite a friend", url: "/" },
+      { title: "Refer a buyer", url: "/" },
     ],
   },
   {
     title: "Socials",
     links: [
-      { title: "Discord", url: "/" },
+      { title: "Snapchat", url: "/" },
       { title: "Instagram", url: "/" },
-      { title: "Twitter", url: "/" },
+      { title: "X", url: "/" },
       { title: "Facebook", url: "/" },
     ],
   },
